@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Indian Festival Explorer</title>
+<link href="styles.css" rel="stylesheet">
+</head>
+<body>
+<div class="toran" aria-hidden="true"></div>
+<main class="page">
+  <header class="header">
+    <h1>Indian Festival Explorer</h1>
+  </header>
+  <section id="next" class="hero" aria-live="polite">Loading festivals…</section>
+  <div class="toolbar">
+    <button class="tab-btn" data-view="upcoming" aria-pressed="true">Upcoming</button>
+    <button class="tab-btn" data-view="past" aria-pressed="false">Past</button>
+    <button class="tab-btn" data-view="all" aria-pressed="false">All</button>
+    <button class="tab-btn" data-view="range" aria-pressed="false">Date range</button>
+  </div>
+  <div class="controls">
+    <div class="field">
+      <input id="q" type="search" class="input" placeholder="Search, e.g. Holi" aria-label="Search">
+    </div>
+    <div class="field">
+      <select id="religion" class="input" aria-label="Religion">
+        <option value="">All religions</option>
+      </select>
+    </div>
+  </div>
+  <div id="range" class="range-row">
+    <label class="date-field">From<input id="from" type="date" class="input"></label>
+    <label class="date-field">To<input id="to" type="date" class="input"></label>
+  </div>
+  <p id="count" class="count" role="status"></p>
+  <div id="list" class="grid"></div>
+</main>
+<script type="module" src="script.js"></script>
+</body>
+</html>
